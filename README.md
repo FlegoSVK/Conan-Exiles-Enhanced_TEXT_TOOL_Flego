@@ -1,5 +1,3 @@
-<div align="center">
-
 <img src="./Tool_Source/app_icon.png" alt="Conan Exiles Enhanced TEXT TOOL Icon" width="128" />
 
 # Conan Exiles Enhanced — TEXT TOOL (Flego)
